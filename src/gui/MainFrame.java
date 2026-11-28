@@ -41,7 +41,7 @@ public class MainFrame extends JFrame {
     private final JPanel root = new JPanel(cards);
 
     public MainFrame() {
-        super("CPU and Disk Scheduling Simulator");
+        super("Aggin CPU and Disk Scheduling Simulator");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
 
         Runnable back = this::showMenu;
