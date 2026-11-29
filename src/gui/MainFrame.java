@@ -20,9 +20,8 @@ import javax.swing.JPanel;
 import javax.swing.SwingConstants;
 
 /**
- * Application window and integration point of all modules.
- * Each screen is a JPanel registered under a key in a CardLayout.
- * To add an algorithm: create its scheduler class, then add one line in the constructor.
+   Application window and integration point of all modules.
+   Each screen is a JPanel registered under a key in a CardLayout.
  */
 public class MainFrame extends JFrame {
 
@@ -32,9 +31,9 @@ public class MainFrame extends JFrame {
     private static final String[] MEMBERS = {
         "Johann Sebastian Ballesteros - Leader - SCAN",
         "Eyric Jan Bandong - Documentation Lead - Shortest Job First",
-        "Sam Aeron Certeza - Video Lead - LOOK",
+        "Sam Aeron Certeza - Testing Lead - LOOK",
         "Dominic Cyrus Lu - Testing Lead - Multilevel Queue",
-        "Matthew Velasco - Testing Lead - Priority Preemptive"
+        "Matthew Velasco - Video Lead - Priority Preemptive"
     };
 
     private final CardLayout cards = new CardLayout();
@@ -72,7 +71,7 @@ public class MainFrame extends JFrame {
         show(KEY_MENU);
     }
 
-    /** About screen: group name and members. */
+    // About screen: group name and members.
     private JPanel buildAbout(Runnable onBack) {
         JPanel panel = new JPanel(new BorderLayout(10, 20));
         panel.setBorder(BorderFactory.createEmptyBorder(40, 60, 30, 60));
