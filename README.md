@@ -6,7 +6,7 @@
 
 **Term: 1st Semester, AY 2026–2027**
 
-**Repository:** [\[GitHub repository link\]](https://github.com/johann-ballesteros/Aggin-3ITA-ICS26012-FinalsProject)
+**Repository:** https://github.com/johann-ballesteros/Aggin-3ITA-ICS26012-FinalsProject
 
 A stand-alone Java (Swing) application that simulates CPU scheduling and disk
 scheduling algorithms. It shows a Gantt chart or head-path graph, a
