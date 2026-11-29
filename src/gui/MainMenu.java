@@ -14,7 +14,6 @@ import javax.swing.SwingConstants;
 
 /**
  * Main menu screen: the four assigned-algorithm groups plus About and Exit.
- * It only reports which screen was chosen; MainFrame decides what to show.
  */
 public class MainMenu extends JPanel {
 

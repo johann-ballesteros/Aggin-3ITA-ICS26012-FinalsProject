@@ -239,7 +239,6 @@ public class CPUPanel extends JPanel {
 
     private void loadSample() {
         // Practice data; row = {arrival, burst, priority, queue}.
-        // TODO (Leader): replace with the facilitator's practice problem sets.
         stopEditing();
         inputModel.setRowCount(0);
         for (int[] s : sampleData()) {
@@ -255,19 +254,22 @@ public class CPUPanel extends JPanel {
                 inputModel.setValueAt(String.valueOf(s[3]), r, col++);
             }
         }
-        quantumField.setText("2");
+        quantumField.setText(scheduler.usesQueueLevel() ? "3" : DEFAULT_QUANTUM);
         resultPanel.clear();
     }
 
-    private int[][] sampleData() {
-        if (scheduler.usesQueueLevel()) {
-            return new int[][] {{0, 5, 0, 2}, {1, 3, 0, 1}, {2, 4, 0, 1}};
-        }
-        if (scheduler.usesPriority()) {
-            return new int[][] {{0, 8, 3, 1}, {1, 4, 1, 1}, {2, 2, 4, 1}, {3, 1, 2, 1}};
-        }
-        return new int[][] {{0, 7, 0, 1}, {2, 4, 0, 1}, {4, 1, 0, 1}, {5, 4, 0, 1}};
-    }
+	private int[][] sampleData() {
+		if (scheduler.usesQueueLevel()) {
+			// MLQ: {arrival, burst, priority (unused), queue}
+			return new int[][] {{0, 5, 0, 1}, {0, 4, 0, 1}, {0, 9, 0, 2}, {10, 6, 0, 1}};
+		}
+		if (scheduler.usesPriority()) {
+			// Priority (Preemptive): {arrival, burst, priority, queue (unused)}
+			return new int[][] {{0, 8, 3, 1}, {1, 4, 1, 1}, {2, 3, 2, 1}, {4, 2, 0, 1}, {6, 3, 4, 1}};
+		}
+		// SJF: {arrival, burst, priority (unused), queue (unused)}
+		return new int[][] {{0, 6, 0, 1}, {1, 3, 0, 1}, {2, 1, 0, 1}, {3, 2, 0, 1}};
+	}
 
     private void reset() {
         stopEditing();
