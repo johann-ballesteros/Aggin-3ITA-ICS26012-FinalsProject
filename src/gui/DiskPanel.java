@@ -142,9 +142,15 @@ public class DiskPanel extends JPanel {
                 throw new IllegalArgumentException(name + " cannot be negative.");
             }
             return value;
-        } catch (NumberFormatException e) {
-            throw new IllegalArgumentException(name + " must be a whole number.");
-        }
+		} catch (NumberFormatException e) {
+			if (text.startsWith("-")) {
+				throw new IllegalArgumentException(name + " cannot be negative.");
+			}
+			if (text.matches("\\d+")) {
+				throw new IllegalArgumentException(name + " is too large.");
+			}
+			throw new IllegalArgumentException(name + " must be a whole number.");
+		}
     }
 
     private double parsePositiveDouble(JTextField field, String name) {
@@ -176,9 +182,12 @@ public class DiskPanel extends JPanel {
         for (String token : tokens) {
             try {
                 requests.add(Integer.parseInt(token));
-            } catch (NumberFormatException e) {
-                throw new IllegalArgumentException("\"" + token + "\" is not a valid cylinder number.");
-            }
+			} catch (NumberFormatException e) {
+				if (token.matches("-?\\d+")) {
+					throw new IllegalArgumentException("Request " + token + " is out of range.");
+				}
+				throw new IllegalArgumentException("\"" + token + "\" is not a valid cylinder number.");
+			}
         }
         return requests;
     }
