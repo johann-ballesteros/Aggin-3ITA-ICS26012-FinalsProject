@@ -100,7 +100,7 @@ public class CPUPanel extends JPanel {
 					+"<br> Each queue follows its own scheduling algorithm.<br>"
 					+"<br><b>Queues:</b>" 
 					+"<br> Q1 = Round Robin (highest priority)"
- 					+"<br> Q2 = FCFS (lowest priority). "
+					+"<br> Q2 = FCFS (lowest priority).</html>"
             ));
         }
 		else if (scheduler.usesPriority()) {
