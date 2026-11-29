@@ -15,7 +15,7 @@ import java.util.List;
 
 import javax.swing.JPanel;
 
-/** Draws a Gantt chart on a time scale (block width proportional to duration), idle time included. */
+// Draws a Gantt chart on a time scale (block width proportional to duration), idle time included.
 public class GanttChartPanel extends JPanel {
 
     private static final int UNIT_WIDTH = 28;   // pixels per time unit
