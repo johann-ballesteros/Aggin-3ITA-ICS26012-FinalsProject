@@ -43,7 +43,7 @@ algorithms. Nothing is hard-coded.
 
 ## How to Run
 
-Double-click `Aggin_ICS26012.jar`, or run from a terminal:
+Double-click `Aggin_ICS26012.jar`(included in SourceCode.zip), or run from a terminal:
 
 ```
 java -jar Aggin_ICS26012.jar
@@ -107,7 +107,8 @@ ICS26012-Project/
 │   ├── disk/   Disk schedulers (DiskScheduler interface, SCAN, LOOK, DiskResult)
 │   ├── gui/    Swing screens (MainFrame, MainMenu, CPUPanel, DiskPanel, result panels, Gantt chart)
 │   └── main/   Main.java (entry point)
-├── README.md
+├── manifest.txt
+└── README.md
 ```
 
 Algorithm logic is kept separate from the user interface. Each algorithm implements
