@@ -53,7 +53,7 @@ public class DiskResultPanel extends JPanel {
         graphPanel.add(graph, BorderLayout.CENTER);
 
         // Inner split: steps in the middle, summary at the bottom.
-        // Weight 1.0 gives all extra space to the steps table.
+        // Weight 0.7 gives all extra space to the steps table.
         JSplitPane lower = new JSplitPane(JSplitPane.VERTICAL_SPLIT, stepsScroll, summaryArea);
         lower.setResizeWeight(0.7);
 

@@ -70,7 +70,7 @@ public class CPUResultPanel extends JPanel {
         ganttScroll.setPreferredSize(new Dimension(400, 160));
 
         // Inner split: table in the middle, summary at the bottom.
-        // Weight 1.0 gives all extra space to the table; the summary keeps its size.
+        // Weight 0.7 gives all extra space to the table; the summary keeps its size.
         JSplitPane lower = new JSplitPane(JSplitPane.VERTICAL_SPLIT, tableScroll, summaryArea);
         lower.setResizeWeight(0.7);
 

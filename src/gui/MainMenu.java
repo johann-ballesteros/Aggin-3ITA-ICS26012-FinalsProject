@@ -13,7 +13,7 @@ import javax.swing.JPanel;
 import javax.swing.SwingConstants;
 
 /**
- * Main menu screen: the four assigned-algorithm groups plus About and Exit.
+ * Main menu screen: the five assigned-algorithm groups plus About and Exit.
  */
 public class MainMenu extends JPanel {
 

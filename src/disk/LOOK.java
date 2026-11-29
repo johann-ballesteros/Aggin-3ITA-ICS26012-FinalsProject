@@ -12,8 +12,6 @@ import java.util.List;
  * last pending request. Unlike SCAN, LOOK does not travel to the physical
  * end of the disk unless a request is located there.
  *
- * This implementation follows the supplied LookAlgorithm calculation while
- * implementing the project's shared DiskScheduler interface.
  */
 public class LOOK implements DiskScheduler {
 

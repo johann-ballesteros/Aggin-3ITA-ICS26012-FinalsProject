@@ -92,7 +92,7 @@ public class CPUPanel extends JPanel {
 
         JPanel topSection = new JPanel(new GridLayout(0, 1, 0, 6));
 		
-		//Descrip
+		//Description
         if (scheduler.usesQueueLevel()) {
             topSection.add(new JLabel(
                     "<html><b>Multi Level Queue:</b>"

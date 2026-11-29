@@ -4,11 +4,10 @@ import java.util.List;
 
 /**
  * Shared interface for all disk scheduling algorithms.
- * Agree on this with the Leader so every module plugs into the GUI unchanged.
  */
 public interface DiskScheduler {
 
-    /** Initial head direction (used by SCAN, C-SCAN, LOOK, C-LOOK). */
+    // Initial head direction (used by SCAN, C-SCAN, LOOK, C-LOOK).
     enum Direction { LEFT, RIGHT }
 
     /**
