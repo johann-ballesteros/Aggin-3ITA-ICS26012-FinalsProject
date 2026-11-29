@@ -1,8 +1,11 @@
 # CPU and Disk Scheduling Simulator
 
 **Course: ICS26012 – Operating Systems, 3ITA**
+
 **Group: Aggin**
+
 **Term: 1st Semester, AY 2026–2027**
+
 **Repository:** [\[GitHub repository link\]](https://github.com/johann-ballesteros/Aggin-3ITA-ICS26012-FinalsProject)
 
 A stand-alone Java (Swing) application that simulates CPU scheduling and disk
