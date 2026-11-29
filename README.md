@@ -15,11 +15,13 @@ algorithms. Nothing is hard-coded.
 
 ## Team
 
+'''
 | Johann Sebastian Ballesteros | Leader | SCAN |
 | Eyric Jan Bandong | Documentation Lead | Shortest Job First (SJF) |
 | Sam Aeron Certeza | Video Lead | LOOK |
 | Dominic Cyrus Lu | Testing Lead | Multilevel Queue (MLQ) |
 | Matthew James C. Velasco | Testing Lead | Priority (Preemptive) |
+'''
 
 ## Algorithms
 
